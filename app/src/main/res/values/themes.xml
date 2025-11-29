@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base: Material3, sin nada experimental -->
+    <style name="Theme.DexPro" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Fondo BLANCO para que, si algo falla, NO veas negro -->
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- NO uses android:windowLightNavigationBar con minSdk=26 -->
+    </style>
+</resources>
